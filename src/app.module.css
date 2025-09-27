@@ -13,23 +13,30 @@
 
 .text p,
 .text h1 {
-  opacity: 0;
   display: block;
-  visibility: visible;
-  animation: fadein 0.2s forwards ease-out;
   margin-bottom: 1.5rem;
 }
 
-.text a {
+.fadeIn {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadein 0.5s ease-out forwards;
+  will-change: opacity, transform;
+}
+
+.text a,
+.a {
   text-decoration: none;
   border-bottom: 3px solid currentColor;
   color: inherit;
   padding-bottom: 2px;
   margin: 0 0.5rem;
   font-weight: bold;
+  transition: border-bottom-color 0.2s ease;
 }
 
-.text a:hover {
+.text a:hover,
+.a:hover {
   border-bottom-color: transparent;
 }
 
@@ -80,6 +87,14 @@
   100% {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fadeIn {
+    animation: none;
+    opacity: 1;
+    transform: none;
   }
 }
 
