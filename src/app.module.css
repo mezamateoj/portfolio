@@ -1,114 +1,99 @@
 .text {
-  display: block;
-  opacity: 1;
-  font-size: 2.5rem;
-  line-height: 1.2;
-  font-weight: bold;
-  font-variant-ligatures: normal;
-  visibility: visible;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 2rem;
+    display: block;
+    opacity: 1;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    font-weight: bold;
+    font-variant-ligatures: normal;
+    visibility: visible;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
 }
 
 .text p,
 .text h1 {
-  display: block;
-  margin-bottom: 1.5rem;
+    display: block;
+    margin-bottom: 1.5rem;
 }
 
 .fadeIn {
-  opacity: 0;
-  transform: translateY(12px);
-  animation: fadein 0.5s ease-out forwards;
-  will-change: opacity, transform;
+    opacity: 0;
+    transform: translateY(12px);
+    animation: fadein 0.5s ease-out forwards;
+    will-change: opacity, transform;
 }
 
 .text a,
 .a {
-  text-decoration: none;
-  border-bottom: 3px solid currentColor;
-  color: inherit;
-  padding-bottom: 2px;
-  margin: 0 0.5rem;
-  font-weight: bold;
-  transition: border-bottom-color 0.2s ease;
+    text-decoration: none;
+    border-bottom: 3px solid currentColor;
+    color: inherit;
+    padding-bottom: 2px;
+    margin: 0 0.5rem;
+    font-weight: bold;
+    transition: border-bottom-color 0.2s ease;
 }
 
 .text a:hover,
 .a:hover {
-  border-bottom-color: transparent;
+    border-bottom-color: transparent;
 }
 
 .currentSection {
-  margin-top: 6rem;
+    margin-top: 6rem;
 }
 
 .currentSection h2 {
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
 }
 
 .currentList {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .currentList li {
-  margin-bottom: 1rem;
-  display: flex;
-  align-items: flex-start;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: flex-start;
 }
 
 .currentList li:before {
-  content: "–";
-  margin-right: 1rem;
+    content: "–";
+    margin-right: 1rem;
 }
 
 .link {
-  border-bottom: 3px solid currentColor;
-  display: inline-block;
-  line-height: 1;
-  text-decoration: none;
-  color: inherit;
+    border-bottom: 3px solid currentColor;
+    display: inline-block;
+    line-height: 1;
+    text-decoration: none;
+    color: inherit;
 }
 
 .link:hover {
-  border-bottom-color: transparent;
+    border-bottom-color: transparent;
 }
 
 @keyframes fadein {
-  0% {
-    opacity: 0;
-    transform: translateY(10px);
-  }
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
 
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fadeIn {
-    animation: none;
-    opacity: 1;
-    transform: none;
-  }
+    .fadeIn {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
 }
-
-@font-face {
-  font-family: "Scope";
-  src: url("https://temper.one/assets/fonts/Scope-Light.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Scope";
-  src: url("https://temper.one/assets/fonts/Scope-Bold.woff2") format("woff2");
-  font-weight: bold;
-  font-style: normal;
-}
-

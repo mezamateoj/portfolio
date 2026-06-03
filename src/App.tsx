@@ -11,7 +11,7 @@ export default function Home() {
         className={styles.fadeIn}
         style={{
           animationDelay: "0.2s",
-          fontSize: "2.5rem",
+          fontSize: "1.75rem",
           marginTop: "4rem",
         }}
       >
@@ -19,6 +19,7 @@ export default function Home() {
         <a
           href="https://www.linkedin.com/in/mezamateo/"
           target="_blank"
+          rel="noreferrer"
           className={styles.a}
         >
           Linkedin
@@ -29,23 +30,14 @@ export default function Home() {
         className={`${styles.currentSection} ${styles.fadeIn}`}
         style={{ animationDelay: "0.4s" }}
       >
-        <h2>Right Now I'm...</h2>
+        <h2>Right Now I'm…</h2>
         <ul className={styles.currentList}>
-          <li>
-            Building{" "}
-            <a
-              href="https://ghosted-job.vercel.app/"
-              target="_blank"
-              className={styles.a}
-            >
-              Ghosted
-            </a>
-          </li>
           <li>
             Learning and going through{" "}
             <a
               href="https://csprimer.com/courses/"
               target="_blank"
+              rel="noreferrer"
               className={styles.a}
             >
               CS Primer
@@ -53,25 +45,52 @@ export default function Home() {
           </li>
 
           <li>
-            Working as a Full Stack Developer
-            <a href="https://www.lidz.ai/" target="_blank" className={styles.a}>
+            Working as a Software Engineer at{" "}
+            <a
+              href="https://www.lidz.ai/"
+              target="_blank"
+              rel="noreferrer"
+              className={styles.a}
+            >
               Lidz
             </a>
           </li>
         </ul>
+
+        <p style={{ fontSize: "1.25rem", lineHeight: 1.4, marginTop: "2rem" }}>
+          Some of the things I've contributed to:
+          <br />
+          <br />- Created an LLM provider abstraction to switch between OpenAI,
+          Anthropic, and Gemini behind one interface — models, tools, tracing,
+          and fallbacks.
+          <br />
+          <br />- Implemented WhatsApp Calls end to end: webhooks, accept/reject
+          flows, call history, and transcription + diarization with OpenAI.
+          <br />
+          <br />- Built notification infrastructure with Pub/Sub and Firebase,
+          and introduced Cloud Tasks for async processing, schedulers, and
+          workers.
+          <br />
+          <br />- Created internal logger and tracer packages — structured
+          logging, sensitive-data redaction, and GCP trace correlation.
+          <br />
+          <br />- Built a Python/FastAPI service to evaluate LLM agent quality
+          with Langfuse, BigQuery, and Cloud Run jobs.
+        </p>
       </section>
 
       <section
         className={`${styles.currentSection} ${styles.fadeIn}`}
         style={{ animationDelay: "0.6s" }}
       >
-        <h2>Future Plans...</h2>
+        <h2>Future Plans…</h2>
         <ul className={styles.currentList}>
           <li>
             Read and learn from
             <a
               href="https://dataintensive.net/"
               target="_blank"
+              rel="noreferrer"
               className={styles.a}
             >
               Designing Data-Intensive Applications
@@ -80,7 +99,12 @@ export default function Home() {
 
           <li>
             Learn
-            <a href="https://ziglang.org/" target="_blank" className={styles.a}>
+            <a
+              href="https://ziglang.org/"
+              target="_blank"
+              rel="noreferrer"
+              className={styles.a}
+            >
               Zig
             </a>
           </li>
@@ -91,37 +115,20 @@ export default function Home() {
         className={styles.fadeIn}
         style={{ marginTop: "6rem", animationDelay: "0.8s" }}
       >
-        <h2 style={{ marginBottom: "2rem" }}>Past stuff...</h2>
-        <p style={{ fontSize: "1.8rem", lineHeight: 1.4 }}>
-          Full Stack Developer with over a year of experience in diverse tech
-          stacks and projects. Here's a glimpse into my recent work:
+        <h2 style={{ marginBottom: "2rem" }}>Past stuff…</h2>
+        <p style={{ fontSize: "1.25rem", lineHeight: 1.4 }}>
+          Before Lidz, I worked full stack across a few projects:
           <br />
-          <br />- Deploy and monitor ml models on production. Use of CDK,
-          Fargate tasks, SNS topics.
+          <br />- Built a full-stack app integrating with SAP (Next.js,
+          TypeScript, Django, AWS CDK/EC2/VPC).
           <br />
-          <br />- Developed a full-stack application interfacing with SAP via
-          its service layer using Next.js (with server actions), TypeScript,
-          Django, AWS CDK, EC2, and VPC configurations for secure site-to-site
-          connectivity.
+          <br />- Created the core RAG pipeline for a chatbot and deployed ML
+          models in production (LlamaIndex, vector DBs, AWS Fargate).
           <br />
-          <br />- Supported and added new features, leveraging TypeScript,
-          Python (FastAPI, Pydantic), GraphQL, and AWS Lambda for serverless
-          computing.
+          <br />- Tuned a Random Forest model with Optuna and optimized data
+          work — query tuning and AWS Glue ETL jobs.
           <br />
-          <br />- Help create the main RAG (Retrieval Augmented Generation)
-          functionality for a chatbot app. employing Llamaindex and vector
-          databases in Python.
-          <br />
-          <br />- Refactored and enhanced a Random Forest model using Optuna for
-          hyperparameter tuning, scikit-learn, and object-oriented Python.
-          <br />
-          <br />- Created materialized views, indexes, and optimized slow
-          queries for better performance.
-          <br />
-          <br />- Set up automated ETL jobs with AWS Glue that execute every 15
-          minutes for data freshness.
-          <br />
-          <br />❓ Plenty random personal projects that i will never finished.
+          <br />❓ Plus plenty of random personal projects I'll never finish.
         </p>
       </section>
 
@@ -129,7 +136,7 @@ export default function Home() {
         className={styles.fadeIn}
         style={{ marginTop: "6rem", animationDelay: "1s" }}
       >
-        <p style={{ fontSize: "1.8rem", lineHeight: 1.4 }}>
+        <p style={{ fontSize: "1.25rem", lineHeight: 1.4 }}>
           When I'm not working you'll find me lifting weights 🏋️, playing
           videogames 🎮 or watching anime 🏯.
         </p>
@@ -139,7 +146,7 @@ export default function Home() {
         className={styles.fadeIn}
         style={{ marginTop: "6rem", animationDelay: "1.2s" }}
       >
-        <p style={{ fontSize: "1.8rem", lineHeight: 1.4 }}>
+        <p style={{ fontSize: "1.25rem", lineHeight: 1.4 }}>
           Say Hi:{" "}
           <a href="mailto:mezamateoj@gmail.com" className={styles.a}>
             mezamateoj@gmail.com
