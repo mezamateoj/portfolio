@@ -1,38 +1,47 @@
 :root {
-  /* font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; */
-  /* line-height: 1.5;
-  font-weight: 400; */
+  --paper: #f4f1ea;
+  --paper-2: #ebe7dd;
+  --cobalt: #1f3fd1;
+  --cobalt-ink: #142a8f;
+  --cobalt-tint: #dde3fa;
+  --cobalt-wash: #eef1fc;
+  --ink: #141a3a;
+  --muted: #5a6080;
+  --rule: rgba(20, 26, 58, 0.14);
 
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  --display: "Anton", "Impact", sans-serif;
+  --mono: "Space Mono", ui-monospace, monospace;
 
-  font-family: "Space Grotesk", sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
+  color-scheme: light;
+  color: var(--ink);
+  background-color: var(--paper);
+  font-family: var(--mono);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
-  min-height: 100vh;
-
 }
 
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
 
 ::selection {
-  background: rgba(96, 122, 152, 0.99);
-  color: #fff;
+  background: var(--cobalt);
+  color: var(--paper);
 }
